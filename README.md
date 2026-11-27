@@ -105,6 +105,8 @@ Bot Token は本機の `data/discord_voice_config.json` に平文で保存され
 
 ### 画像について
 
+ロード画面とチャンピオン選択画面の構造を説明する[模式図](docs/加载界面判定示范图.png)は、生成 AI（gpt-image 2.0）で作成しました。
+
 - このリポジトリの `assets/` には、チャンピオン画像とスペルアイコンを含めています。
 - OpenCV テンプレート照合による画面からのチャンピオン・スペル認識（`assets/opencv_heroes/`、`assets/summoner_spells/`）と、画面上のアイコン表示（`assets/champion_icons/`、`assets/champions/`、`assets/summoner_spells/`）に使用します。
 - これらの画像の権利は Riot Games にあり、スペルアイコンの出どころの記録は `assets/summoner_spells/SOURCES.md` にあります。
