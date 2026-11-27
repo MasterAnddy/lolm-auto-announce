@@ -2,7 +2,7 @@
 
 这份目录是 **Wild Rift 敌方技能监控 / 闪现计时器** 的可继续开发源码。推荐入口是 `启动新版闪现计时器.py`；`app.py` 是识别引擎与旧调试窗口，不是日常用户入口。
 
-公开版基线（2026-11-27）：安装 `requirements.txt` 后，在 macOS、Python 3.12 下运行 `python -m unittest discover -s tests -q`，281 项通过，0 项跳过。2026-09-13 的 Windows 交接快照记录了当时的 241 项。
+公开版基线（2026-11-27）：安装 `requirements.txt` 后，在 Windows 11、Python 3.12 下运行 `python -m unittest discover -s tests -q`，281 项通过，0 项跳过。2026-09-13 的 Windows 交接快照记录了当时的 241 项。
 
 ## 五分钟启动
 
