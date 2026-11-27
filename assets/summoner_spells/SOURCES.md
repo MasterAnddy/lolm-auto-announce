@@ -12,5 +12,5 @@ Its file pages list 128×128 current-client Wild Rift spell icons, for example
 was blocked by the site's anti-bot layer in this environment, so those files were
 not silently substituted or regenerated.
 
-All artwork remains owned by Riot Games and is used only as local recognition
-reference data.
+Riot Games owns the artwork. This project uses the icons as templates for local
+recognition and displays them in the cooldown panel. This is an unofficial project and is not endorsed by Riot Games.

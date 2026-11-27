@@ -2,7 +2,7 @@
 
 这份目录是 **Wild Rift 敌方技能监控 / 闪现计时器** 的可继续开发源码。推荐入口是 `启动新版闪现计时器.py`；`app.py` 是识别引擎与旧调试窗口，不是日常用户入口。
 
-交接快照日期：2026-09-13。交接前基线为 Windows + Python 3.12，`python -m unittest discover -s tests -q` 共 241 项测试通过。
+公开版基线（2026-11-27）：安装 `requirements.txt` 后，在 macOS、Python 3.12 下运行 `python -m unittest discover -s tests -q`，281 项通过，0 项跳过。2026-09-13 的 Windows 交接快照记录了当时的 241 项。
 
 ## 五分钟启动
 
@@ -21,11 +21,11 @@ python ".\启动新版闪现计时器.py"
 
 `安装视频识别环境.bat` 会单独创建 `.ocr_env` 并安装 PaddleOCR。这个环境体积很大且包含本机路径，因此不在源码包中。首次安装 Paddle 模型或依赖需要联网；安装完成后常规识别可在本机运行。
 
-也可以双击 `启动新版闪现计时器.bat`。`启动英雄识别器.bat` 是兼容入口，最终仍打开新版界面。
+日常启动使用 `RUN_APP.bat`，它会调用 `.venv` 中的 Python。
 
 ## 首次配置
 
-程序在配置不存在时会使用安全默认值，并允许从主界面创建配置。若希望预先准备文件，可复制示例：
+程序在配置不存在时会使用内置默认值，并允许从主界面创建配置。若希望预先准备文件，可复制示例：
 
 ```powershell
 Copy-Item app_config.example.json app_config.json
@@ -36,7 +36,7 @@ Copy-Item data\discord_voice_config.example.json data\discord_voice_config.json
 
 Discord Bot Token 只能写入本机 `data/discord_voice_config.json`，不要写进源码、测试、截图、提交记录或问题报告。直播与语音使用同一个 Discord 语音频道 ID；远程确认频道可单独配置。接手者需要使用自己的 Bot、服务器和频道。
 
-本地视觉 AI 是可选功能。默认示例将它关闭；启用时使用 OpenAI-compatible 的本机/私网接口，默认可连接 Ollama 的 `qwen3-vl:8b`。没有本地视觉模型时，PaddleOCR、OpenCV 与状态机主流程仍可运行。
+本地视觉 AI 是可选功能。未创建配置文件时，程序会尝试本机 Ollama 接口；复制示例后，`enabled` 为 `false`。启用时可以指定本机或私网 IP 上的 OpenAI-compatible 服务，裁片由对应主机处理。模型不可用时，PaddleOCR、OpenCV 与状态机继续工作。
 
 ## 架构与数据流
 
@@ -77,12 +77,12 @@ flowchart LR
 
 ## 关键设计约束
 
-- 五种界面语言共用同一个业务流程。语言选择只切换 OCR 模型、阶段词、英雄正式名称和技能别名，不能产生五套不同坐标逻辑。
+- 五种界面语言共用阶段流程、坐标逻辑和 PP-OCRv5 mobile 模型。语言设置切换阶段词、英雄名、技能别名及 Windows OCR 语言。
 - 加载界面识别与阵容完整度是两件事。低置信加载只能请求确认，不能直接清空或覆盖阵容。
 - 游戏中只在真实金币/商店 HUD 下方扫描技能提示。打开全屏商店、计分板、选人和结算时不能扫描商品格或队友提示。
 - 自动结果不足 3/5 时不能覆盖已有阵容；用户手动修正后，本局自动结果不能悄悄改回去。
-- 所有需要人操作的确认都必须有简短语音提示。Discord 语音不可用时，确认提示回退到本机语音。
-- Discord 远程确认是本地确认的并行入口，不能让程序变成只能在 Discord 操作。
+- 确认提示在 Discord 语音关闭或未连接时使用本机语音；连接后由 Edge 在线合成，在频道播放。合成或播放时出现的异常会记录在语音状态中。
+- 技能归属可在本地或已启用的 Discord 确认频道作答；Bot 会把证据图、OCR 原文和候选发送到该频道。加载页、敌方上下排及补齐阵容在本地作答。
 - 画面坐标必须以裁净后的游戏画面或视觉锚点为基准，不能以 Discord 外层窗口的固定像素为基准。
 
 ## 测试与常用开发命令
@@ -105,11 +105,11 @@ python -m unittest tests.test_discord_stream tests.test_match_lifecycle tests.te
 python -c "import app, discord_stream, stage_classifier; print('imports ok')"
 ```
 
-测试可能显示 Pillow `getdata()` 的弃用警告；在当前依赖版本中不影响通过，但后续应改用 Pillow 建议的新接口。不要为了让测试安静而隐藏真正的异常。
+应用读取像素时优先使用 Pillow 的 `get_flattened_data()`，旧版使用 `getdata()`。
 
 ## 学习型阶段分类器
 
-运行时需要并已随包提供：
+随包提供的模型、评估记录和标注清单：
 
 - `models/stage_classifier/mobilenetv2-12.onnx`
 - `models/stage_classifier/current/stage_head.npz`
@@ -117,7 +117,7 @@ python -c "import app, discord_stream, stage_classifier; print('imports ok')"
 - `models/stage_classifier/current/evaluation.json`
 - `models/stage_classifier/labels.json`
 
-困难画面会写入 `data/stage_training/inbox/`。原始历史直播截图可能带有玩家名称，因此不包含在对外源码包中；接手者应在自己的环境重新积累和人工标注。训练脚本不得根据旧识别结果自动生成真值。
+困难画面会写入 `data/stage_training/inbox/`。公开版保留历史标签和预训练分类头，重训须另外准备截图和划分。各类别的样本要求及划分步骤见[中文使用说明](README.zh-CN.md#离线学习型加载页安全门)。
 
 `tests/fixtures/stage_classifier_features.npz` 只保存三张历史回归画面经过冻结 ONNX 骨干得到的 1000 维数值特征，用于验证当前分类头；它不包含截图像素、OCR 文本或玩家名称。测试还会用纯色合成图实际运行一次 ONNX 骨干，因此特征夹具不会掩盖骨干缺失或损坏。
 
@@ -129,7 +129,7 @@ python scripts\train_stage_classifier.py
 python scripts\train_stage_classifier.py --activate
 ```
 
-先不带 `--activate` 训练并检查 `models/stage_classifier/candidates/<时间戳>/evaluation.json`。只有误报安全门、验证集和测试集都通过时才激活；激活会保存上一版并热加载新分类头。
+先不带 `--activate` 训练并检查候选目录中的 `evaluation.json`。分类头权重用训练集拟合，验证集用于选择超参数，验证和测试的负例共同决定加载概率门槛；两组的误报数与召回率共同决定能否激活。激活会保留上一版。从主窗口启动训练时，成功后会通知当前读取线程热加载。
 
 ## 本地生成文件
 
@@ -170,6 +170,6 @@ powershell -ExecutionPolicy Bypass -File scripts\build_source_handoff.ps1
 ## 已知环境问题
 
 - Discord 硬件加速可能让 `PrintWindow` 或系统截图得到黑帧；可保持窗口可见、关闭 Discord 硬件加速或使用手动选区。
-- Windows OCR 语言包不是必需依赖，但会影响极模糊阶段标题的快速回退；主英雄/技能 OCR 使用 PaddleOCR。
+- 手动计分板定位 K/D/A 时需要可用的 Windows OCR；程序依次尝试所选语言、英语和系统默认设置。阶段判定可结合画面布局和后台 PaddleOCR，英雄名及技能 OCR 主要使用 PaddleOCR。
 - 首次 PaddleOCR 冷启动和首次下载模型会明显慢于后续热识别。
 - `app.py` 直接运行会显示旧调试界面；正式本地入口始终是 `启动新版闪现计时器.py`。
