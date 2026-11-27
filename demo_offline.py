@@ -164,7 +164,7 @@ def show_false_positive_guards(out: TextIO) -> None:
     cases = [
         ("Zeal", "ショップのアイテム名。ヒール（Heal）と 1 文字違い"),
         ("传送门", "マップ上の転送ゲート。テレポートではない"),
-        ("LEghost", "プレイヤー ID。ゴースト（Ghost）ではない"),
+        ("TestIDghost", "テスト用のプレイヤー ID。ゴースト（Ghost）ではない"),
         ("プレイヤー（アーリ） ジン－フラ", "技能名が途中で切れている"),
     ]
     for text, reason in cases:

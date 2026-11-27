@@ -473,10 +473,10 @@ class ChatAICandidateMergeTests(unittest.TestCase):
             "english": "",
             "spell": "闪现",
             "spell_score": 1.0,
-            "raw": "五月夏至（弗拉迪米尔）：烟炎-闪现",
+            "raw": "测试玩家乙（弗拉迪米尔）：烟炎-闪现",
         }
         candidate = self._candidate("Vladimir", spell="闪现")
-        candidate["raw_text"] = "五月夏至（弗拉迪米尔）：烟炎-闪现"
+        candidate["raw_text"] = "测试玩家乙（弗拉迪米尔）：烟炎-闪现"
 
         self.assertIsNone(merge_chat_ai_candidate([base_event], candidate))
 

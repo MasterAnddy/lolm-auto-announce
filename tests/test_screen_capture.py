@@ -125,7 +125,7 @@ class ScreenCaptureTests(unittest.TestCase):
                     self.assertGreaterEqual(confidence, 0.99)
 
     def test_english_fallback_does_not_match_inside_player_id(self):
-        self.assertEqual(match_scoreboard_hero("Zedestiny")[1], "")
+        self.assertEqual(match_scoreboard_hero("ZedTestID")[1], "")
 
     def test_simplified_versions_share_ocr_engine_but_not_hero_names(self):
         self.assertEqual(paddle_ocr_language("zh-Hans"), "ch")

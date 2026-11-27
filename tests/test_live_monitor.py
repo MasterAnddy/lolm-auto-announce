@@ -172,7 +172,7 @@ class LiveMonitorBufferTests(unittest.TestCase):
     def test_english_enemy_color_uses_recognized_target_without_parentheses(self):
         backend = load_paddle_backend_without_model()
         line = {
-            "text": "MasterKoji Yunara Aatrox - Flash",
+            "text": "TestPlayerBeta Yunara Aatrox - Flash",
             "box": [0, 5, 320, 30],
             "height": 25,
         }

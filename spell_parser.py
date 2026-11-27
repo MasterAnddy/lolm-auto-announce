@@ -141,7 +141,7 @@ def parse_spell_text(text: str, language: str | None = None) -> dict | None:
     # such as ``Vladimir Flash`` became ``vladimirflash`` before the word-
     # boundary check. Preserve evidence from the final original ASCII token so
     # a dropped hyphen/space is recoverable without accepting IDs like
-    # ``LEghost`` or shop text such as ``Zeal``.
+    # ``TestIDghost`` or shop text such as ``Zeal``.
     ascii_tail_match = re.search(r"([A-Za-z0-9]+)[^A-Za-z0-9]*$", original)
     ascii_tail = normalize(ascii_tail_match.group(1)) if ascii_tail_match else ""
     for canonical, aliases in SPELL_ALIASES.items():
@@ -175,8 +175,8 @@ def parse_spell_text(text: str, language: str | None = None) -> dict | None:
                 trailing = compact[absolute_end:]
                 if any(character.isalnum() for character in trailing):
                     continue
-                # 英文技能名必须是独立词。否则计分板玩家 ID ``LEghost``
-                # 或 OCR 少一个字母后的 ``LEghos`` 会被高分误判成幽灵疾步。
+                # 英文技能名必须是独立词。否则计分板玩家 ID ``TestIDghost``
+                # 或 OCR 少一个字母后的 ``TestIDghos`` 会被高分误判成幽灵疾步。
                 if re.fullmatch(r"[a-z0-9]+", alias):
                     before = compact[absolute_start - 1] if absolute_start > 0 else ""
                     after = compact[absolute_end] if absolute_end < len(compact) else ""

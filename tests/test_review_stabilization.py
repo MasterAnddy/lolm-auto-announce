@@ -78,11 +78,11 @@ class ReviewStabilizationTests(unittest.TestCase):
     def test_adjacent_flash_rows_are_not_mistaken_for_the_same_notification(self) -> None:
         first = {
             "spell": "闪现", "line_y": 73.0,
-            "raw": "五月夏至（弗拉迪米尔）：润炎-闪现",
+            "raw": "测试玩家乙（弗拉迪米尔）：润炎-闪现",
         }
         adjacent = {
             "spell": "闪现", "line_y": 92.0,
-            "raw": "五月夏至（弗拉迪米尔）：素拉卡-闪现",
+            "raw": "测试玩家乙（弗拉迪米尔）：素拉卡-闪现",
         }
 
         self.assertFalse(MODULE.LocalTimerWindow._same_spell_notification(first, adjacent))
@@ -90,11 +90,11 @@ class ReviewStabilizationTests(unittest.TestCase):
     def test_fuzzy_clearer_read_closes_the_original_review(self) -> None:
         fuzzy = {
             "spell": "闪现", "line_y": 73.0,
-            "raw": "五月夏至（弗拉迪米尔）：润炎-闪现",
+            "raw": "测试玩家乙（弗拉迪米尔）：润炎-闪现",
         }
         clear = {
             "spell": "闪现", "line_y": 111.0,
-            "raw": "五月夏至（弗拉迪米尔）：烟炎-闪现",
+            "raw": "测试玩家乙（弗拉迪米尔）：烟炎-闪现",
         }
 
         self.assertTrue(MODULE.LocalTimerWindow._same_spell_notification(fuzzy, clear))
@@ -336,10 +336,10 @@ class LoadingTransitionTests(unittest.TestCase):
             "raw": "DRAGON LANE SUPPORT ALLY BANS",
         })
         MODULE.LocalTimerWindow._on_ocr(window, {
-            "raw": "YUUMI JunBreeze ZERI MasterKoji",
+            "raw": "YUUMI TestPlayerAlpha ZERI TestPlayerBeta",
         })
         MODULE.LocalTimerWindow._on_ocr(window, {
-            "raw": "YUUMI JunBreeze ZERI MasterKoji",
+            "raw": "YUUMI TestPlayerAlpha ZERI TestPlayerBeta",
         })
 
         self.assertEqual(window._loading_transition_asserted_until, 0.0)

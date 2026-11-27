@@ -175,8 +175,8 @@ class SpellParserRegressionTests(unittest.TestCase):
                     self.assertEqual(parsed["spell"], canonical)
 
     def test_english_spell_name_inside_scoreboard_player_id_is_rejected(self):
-        self.assertIsNone(parse_spell_text("LEghost"))
-        self.assertIsNone(parse_spell_text("LEghos"))
+        self.assertIsNone(parse_spell_text("TestIDghost"))
+        self.assertIsNone(parse_spell_text("TestIDghos"))
 
     def test_shop_item_zeal_is_not_fuzzy_matched_as_heal(self):
         self.assertIsNone(parse_spell_text("Zeal", "en"))
@@ -189,7 +189,7 @@ class SpellParserRegressionTests(unittest.TestCase):
             "敌方队伍获得了一个战略目标",
             "300TTTT",
             "+45魔法攻击",
-            "NXX·梨花（阿卡丽）：蔚-终极技",
+            "测试队·假名甲（阿卡丽）：蔚-终极技",
         ):
             with self.subTest(text=text):
                 self.assertIsNone(parse_spell_text(text))

@@ -69,7 +69,7 @@ def noisy_corpus(seed: int, size: int) -> list[str]:
                 out.append(rng.choice(alphabet))
         return "".join(out)
 
-    corpus = ["", "—", "Zeal", "LEghost", "传送门", "烬－闪现"]
+    corpus = ["", "—", "Zeal", "TestIDghost", "传送门", "烬－闪现"]
     while len(corpus) < size:
         hero, spell = rng.choice(names), rng.choice(spells)
         corpus.append(rng.choice((

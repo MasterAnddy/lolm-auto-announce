@@ -732,7 +732,7 @@ class DiscordStreamVisionTests(unittest.TestCase):
 
         result = classify_stream_frame(
             image,
-            "YUUMI  JunBreeze  ZERI  MasterKoji  GAREN  AHRI  LEE SIN",
+            "YUUMI  TestPlayerAlpha  ZERI  TestPlayerBeta  GAREN  AHRI  LEE SIN",
         )
 
         self.assertNotEqual(result["screen_type"], "loading")
@@ -815,12 +815,12 @@ class DiscordStreamVisionTests(unittest.TestCase):
 
         promoted = promote_loading_after_draft(
             structured,
-            "YUUMI JunBreeze ZERI MasterKoji",
+            "YUUMI TestPlayerAlpha ZERI TestPlayerBeta",
             draft_armed=True,
         )
         unstructured = promote_loading_after_draft(
             normal,
-            "YUUMI JunBreeze ZERI MasterKoji",
+            "YUUMI TestPlayerAlpha ZERI TestPlayerBeta",
             draft_armed=True,
         )
         scoreboard = promote_loading_after_draft(
