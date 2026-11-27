@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Wild Rift 敌方技能监控</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="appbar">
+  <div class="brand">
+    <div class="brand-mark"><span>WR</span></div>
+    <div class="brand-copy"><div class="brand-title">Wild Rift 敌方技能监控 <span class="version">LOCAL</span></div><small>阵容识别 · 技能追踪 · Discord 直播分析</small></div>
+  </div>
+  <div class="header-tools">
+    <label class="header-select"><span>识别语言</span><select id="language"><option value="zh-Hans">国际服简体中文</option><option value="zh-CN">腾讯国服简体中文</option><option value="zh-Hant">繁體中文</option><option value="en">English</option><option value="ja">日本語</option></select></label>
+    <span id="screen" class="screen-chip">当前画面：尚未检测</span>
+  </div>
+</header>
+
+<main>
+  <section class="left workspace">
+    <div class="panel control-panel">
+      <div class="section-heading">
+        <div><span class="eyebrow">ROSTER &amp; COOLDOWNS</span><h1>敌方阵容与技能 CD</h1><p>识别、校正并追踪五名敌方英雄的召唤师技能</p></div>
+        <div class="section-meta"><span id="count" class="count-chip">0 / 5</span><select id="side" title="仅用于手动计分板截图；Discord 自动模式固定读取敌方右侧"><option value="right">手动计分板 · 敌方右侧</option><option value="left">手动计分板 · 敌方左侧</option></select></div>
+      </div>
+      <div class="actions">
+        <button class="primary" onclick="cmd('capture_loading')">从加载界面识别</button>
+        <button class="primary" onclick="cmd('capture_scoreboard')">从游戏计分板识别</button>
+        <button id="addHeroBtn" onclick="openHero(-1)">添加英雄</button>
+        <button class="danger-subtle" onclick="cmd('clear')">清空阵容</button>
+        <button class="success-subtle" onclick="cmd('ready')">全部就绪</button>
+      </div>
+      <div class="context-note"><span class="info-dot"></span><small id="sideLabel">Discord 自动计分板：敌方固定右侧；手动截图：右侧</small></div>
+      <div id="rosterRecognition" class="roster-recognition idle">
+        <div><b id="rosterRecognitionTitle">阵容识别尚未开始</b><span id="rosterRecognitionMessage">连接直播后会自动识别加载界面，也可以手动截图。</span></div>
+        <button id="retryRosterBtn" onclick="cmd('retry_roster')">重新识别当前直播画面</button>
+      </div>
+    </div>
+
+    <div class="roster-heading"><span>敌方英雄与识别来源</span><span>召唤师技能与冷却状态</span></div>
+    <div id="roster" class="roster-list"></div>
+    <div id="notice" class="notice">阵容尚未载入。连接 Discord 直播后会自动识别，也可手动截图识别。</div>
+    <div class="workspace-footnote">技能提示出现后自动开始倒计时。点击任一技能槽可手动选择、重计或纠错。</div>
+  </section>
+
+  <aside>
+    <div class="panel stream-panel">
+      <div class="section-title-row"><div><span class="eyebrow">LIVE SOURCE</span><h2>Discord 直播监控</h2></div><button class="text-button" onclick="cmd('auto_locate_stream')">自动定位画面</button></div>
+      <label class="quick-profile"><span>频道配置</span><select id="profileQuick"><option value="">未保存频道</option></select></label>
+      <div class="connection-actions"><button class="connect-button" onclick="cmd('connect_discord_stream')">连接直播并加入语音</button><button class="disconnect-button" onclick="cmd('disconnect_discord_stream')">断开</button></div>
+      <button id="forceLoadingBtn" class="force-loading-button" onclick="cmd('recognize_current_loading')">当前直播是加载界面 · 立即识别阵容</button>
+      <div class="secondary-actions"><button onclick="cmd('select_region')">手动选择范围</button><button onclick="cmd('start_monitor')">手动开始监控</button><button onclick="cmd('stop_monitor')">停止技能监控</button></div>
+      <div class="secondary-actions"><button onclick="cmd('review_stage_samples')">审核困难画面</button><button onclick="cmd('train_stage_model')">自动训练画面模型</button></div>
+      <div class="stream-footer"><button class="settings-button" onclick="openVoice()">频道配置与语音播报</button><span id="pending" class="pending-chip">待确认 0</span></div>
+      <small id="streamDetail">自动识别排队、加载、普通游戏、游戏计分板和结算界面，并切换识别方式。</small>
+    </div>
+
+    <div class="panel status-panel">
+      <div class="section-title-row status-title"><div><span class="eyebrow">SYSTEM STATUS</span><h2>监控状态</h2></div><span id="monitorChip" class="status-chip">● 就绪</span></div>
+      <div id="monitorStatus" class="monitor-message">Discord 直播尚未连接</div>
+    </div>
+
+    <div id="latest" class="panel latest">
+      <div class="section-title-row"><div><span class="eyebrow">LATEST EVENT</span><h2>最新识别</h2></div><span class="soft-chip">实时证据</span></div>
+      <div id="reviewBox"></div>
+      <p id="lastText" class="last-text">英雄未识别时，此区域会切换为确认面板。</p>
+      <div class="evidence"><div class="preview-frame"><img id="preview" onclick="zoomPreview()"><span>画面预览</span></div><pre id="ocr">暂无 OCR 记录</pre></div>
+    </div>
+    <details class="panel log-panel"><summary>OCR 调试日志</summary><pre id="log"></pre></details>
+  </aside>
+</main>
+
+<dialog id="heroDialog"><div class="modal"><div class="modal-heading"><div><span class="eyebrow">ROSTER EDITOR</span><h2 id="heroTitle">选择英雄</h2></div><button class="close-button" onclick="closeDialog('heroDialog')">×</button></div><p id="heroContext" class="hero-context"></p><img id="heroEvidence" class="roster-evidence" alt="加载界面识别证据" onclick="showImage(this.src)"><input id="heroSearch" placeholder="搜索英雄名称" oninput="renderHeroes()"><div id="heroGrid" class="hero-grid"></div><div id="heroEditActions" class="modal-actions hero-edit-actions"><button class="danger-subtle" onclick="removeCurrentHero()">移除这个错误英雄</button><span>删除后该位置会保留为“待修正”，可以再次选择正确英雄。</span></div></div></dialog>
+
+<dialog id="spellDialog"><div class="modal"><div class="modal-heading"><div><span class="eyebrow">SPELL EDITOR</span><h2>召唤师技能</h2></div><button class="close-button" onclick="closeDialog('spellDialog')">×</button></div><div id="currentSpell"></div><div id="spellGrid" class="spell-grid"></div></div></dialog>
+
+<dialog id="voiceDialog">
+  <div class="modal voice connection-modal">
+    <div class="modal-heading"><div><span class="eyebrow">DISCORD CONNECTION</span><h2>Discord 连接、语音与远程确认</h2><small>本地确认始终保留；Discord 频道成员可以额外点击按钮确认。</small></div><button class="close-button" onclick="closeDialog('voiceDialog')">×</button></div>
+    <div class="profile-toolbar"><label>已保存配置<select id="dialogProfile"></select></label><button onclick="newConnection()">新建配置</button><button class="danger-subtle" onclick="deleteConnection()">删除当前</button></div>
+    <fieldset><legend>Discord 频道</legend><div class="connection-grid">
+      <label>配置名称<input id="profileName" placeholder="例如：主服务器"></label>
+      <label>Discord 窗口标题提示（可选）<input id="titleHint" placeholder="例如：常规"></label>
+      <label>服务器 ID<input id="guildId" inputmode="numeric" placeholder="Guild ID"></label>
+      <label>直播与语音频道 ID<input id="channelId" inputmode="numeric" placeholder="直播和 Bot 语音使用同一个频道"></label>
+    </div><small>连接时会打开这个频道寻找直播；启用 Discord 语音后，Bot 也会加入同一个频道播报。</small></fieldset>
+    <fieldset><legend>Bot 功能</legend>
+      <div class="switch-row"><label class="check"><input id="localVoice" type="checkbox"><span>本地语音播报</span></label><label class="check"><input id="discordVoice" type="checkbox"><span>连接直播时自动加入 Discord 语音并播报</span></label><label class="check"><input id="remoteConfirm" type="checkbox"><span>允许 Discord 频道成员远程确认</span></label></div>
+      <div class="connection-grid"><label>Bot Token<input id="botToken" type="password" placeholder="已保存时可留空"></label><label>远程确认频道 ID（可选）<input id="confirmChannelId" inputmode="numeric" placeholder="留空则使用上面的直播与语音频道"></label><label>TTS 音色<input id="voiceName" value="zh-CN-XiaoxiaoNeural"></label></div>
+      <small>确认卡会同时保留在本地，并发送到指定频道；任意一端先处理后，另一端会自动标记完成。Bot 需要查看频道、发送消息和附加文件权限。</small>
+      <p id="voiceStatus"></p>
+    </fieldset>
+    <div class="modal-actions"><button class="connect-button" onclick="saveConnection()">保存这套配置</button><button onclick="cmd('voice_connect')">连接 Discord Bot</button><button onclick="cmd('voice_disconnect')">断开 Bot</button><button onclick="cmd('voice_test')">测试 Discord 语音</button><button onclick="cmd('local_voice_test')">测试本地语音</button></div>
+  </div>
+</dialog>
+
+<dialog id="screenConfirmDialog">
+  <div class="modal confirm-modal">
+    <div class="confirm-symbol">?</div>
+    <span class="eyebrow">LIVE SCREEN CONFIRMATION</span>
+    <h2>确认当前直播画面</h2>
+    <p id="screenConfirmMessage">程序检测到疑似加载界面。</p>
+    <p id="screenConfirmDetail" class="confirm-detail"></p>
+    <div class="modal-actions confirm-actions">
+      <button class="connect-button" onclick="answerScreenConfirmation('confirm_enemy_top')">敌方在上排 · 识别上面五人</button>
+      <button class="connect-button" onclick="answerScreenConfirmation('confirm_enemy_bottom')">敌方在下排 · 识别下面五人</button>
+      <button class="danger-subtle" onclick="answerScreenConfirmation('reject_loading')">不是加载界面</button>
+      <button onclick="answerScreenConfirmation('later')">暂不处理</button>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="imageDialog" class="image-dialog" onclick="closeDialog('imageDialog')"><img id="largeImage" class="large-image"></dialog>
+<script src="qrc:///qtwebchannel/qwebchannel.js"></script><script src="app.js"></script>
+</body>
+</html>

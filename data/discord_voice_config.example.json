@@ -1,0 +1,9 @@
+{
+  "bot_token": "",
+  "voice_channel_id": "",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "enabled": false,
+  "local_enabled": false,
+  "confirmations_enabled": true
+}
+

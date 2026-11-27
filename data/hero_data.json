@@ -1,0 +1,2591 @@
+{
+  "上古领主": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Impale",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/Skarner.png",
+    "source_name": "Skarner",
+    "aliases": [
+      "Skarner",
+      "スカーナー",
+      "史加納",
+      "斯卡納",
+      "斯卡纳",
+      "水晶先鋒",
+      "水晶先锋",
+      "蝎子",
+      "蠍子"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "不屈之枪": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Grand Starfall",
+    "ultimate_cd": [
+      90,
+      80,
+      70
+    ],
+    "icon": "icons/heroes/Pantheon.png",
+    "source_name": "Pantheon",
+    "aliases": [
+      "Pantheon",
+      "パンテオン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "不灭狂雷": {
+    "roles": [
+      "TOP",
+      "JG"
+    ],
+    "ultimate_name": "Stormbringer",
+    "ultimate_cd": [
+      90,
+      80,
+      70
+    ],
+    "icon": "icons/heroes/Volibear.png",
+    "source_name": "Volibear",
+    "aliases": [
+      "Volibear",
+      "ボリベア"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "不祥之刃": {
+    "roles": [
+      "MID"
+    ],
+    "ultimate_name": "Death Lotus",
+    "ultimate_cd": [
+      60,
+      50,
+      40
+    ],
+    "icon": "icons/heroes/Katarina.png",
+    "source_name": "Katarina",
+    "aliases": [
+      "Katarina",
+      "カタリナ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "不羁之悦": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Apotheosis",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/Nilah.png",
+    "source_name": "Nilah",
+    "aliases": [
+      "Nilah",
+      "ニーラ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "九尾妖狐": {
+    "roles": [
+      "MID"
+    ],
+    "ultimate_name": "Spirit Rush",
+    "ultimate_cd": [
+      75,
+      65,
+      55
+    ],
+    "icon": "icons/heroes/Ahri.png",
+    "source_name": "Ahri",
+    "aliases": [
+      "Ahri",
+      "アーリ",
+      "阿狸"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "亡灵战神": {
+    "roles": [
+      "TOP"
+    ],
+    "ultimate_name": "Unstoppable Onslaught",
+    "ultimate_cd": [
+      90,
+      70,
+      50
+    ],
+    "icon": "icons/heroes/Sion.png",
+    "source_name": "Sion",
+    "aliases": [
+      "Sion",
+      "サイオン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "仙灵女巫": {
+    "roles": [
+      "SUP"
+    ],
+    "ultimate_name": "Wild Growth",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/Lulu.png",
+    "source_name": "Lulu",
+    "aliases": [
+      "Lulu",
+      "ルル"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "众星之子": {
+    "roles": [
+      "SUP"
+    ],
+    "ultimate_name": "Wish",
+    "ultimate_cd": [
+      85,
+      80,
+      75
+    ],
+    "icon": "icons/heroes/Soraka.png",
+    "source_name": "Soraka",
+    "aliases": [
+      "Soraka",
+      "ソラカ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "傲之追猎者": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Thrill of the Hunt",
+    "ultimate_cd": [
+      85,
+      75,
+      65
+    ],
+    "icon": "icons/heroes/Rengar.png",
+    "source_name": "Rengar",
+    "aliases": [
+      "Rengar",
+      "レンガー"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "光辉女郎": {
+    "roles": [
+      "MID",
+      "SUP"
+    ],
+    "ultimate_name": "Final Spark",
+    "ultimate_cd": [
+      55,
+      45,
+      40
+    ],
+    "icon": "icons/heroes/Lux.png",
+    "source_name": "Lux",
+    "aliases": [
+      "Lux",
+      "ラックス"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "冰霜女巫": {
+    "roles": [
+      "MID"
+    ],
+    "ultimate_name": "Frozen Tomb",
+    "ultimate_cd": [
+      75,
+      66,
+      57
+    ],
+    "icon": "icons/heroes/Lissandra.png",
+    "source_name": "Lissandra",
+    "aliases": [
+      "Lissandra",
+      "リサンドラ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "刀锋之影": {
+    "roles": [
+      "JG",
+      "MID"
+    ],
+    "ultimate_name": "Shadow Assault",
+    "ultimate_cd": [
+      65,
+      55,
+      45
+    ],
+    "icon": "icons/heroes/Talon.png",
+    "source_name": "Talon",
+    "aliases": [
+      "Talon",
+      "タロン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "刀锋舞者": {
+    "roles": [
+      "TOP",
+      "MID"
+    ],
+    "ultimate_name": "Vanguard's Edge",
+    "ultimate_cd": [
+      70,
+      65,
+      60
+    ],
+    "icon": "icons/heroes/Irelia.png",
+    "source_name": "Irelia",
+    "aliases": [
+      "Irelia",
+      "イレリア"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "卡牌大师": {
+    "roles": [
+      "MID"
+    ],
+    "ultimate_name": "Destiny",
+    "ultimate_cd": [
+      100,
+      90,
+      80
+    ],
+    "icon": "icons/heroes/TwistedFate.png",
+    "source_name": "Twisted Fate",
+    "aliases": [
+      "Twisted Fate",
+      "ツイステッド・フェイト"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "双界灵兔": {
+    "roles": [
+      "MID"
+    ],
+    "ultimate_name": "Between Worlds",
+    "ultimate_cd": [
+      100,
+      90,
+      80
+    ],
+    "icon": "icons/heroes/Aurora.png",
+    "source_name": "Aurora",
+    "aliases": [
+      "Aurora",
+      "オーロラ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "发条魔灵": {
+    "roles": [
+      "MID"
+    ],
+    "ultimate_name": "Command: Shockwave",
+    "ultimate_cd": [
+      75,
+      65,
+      55
+    ],
+    "icon": "icons/heroes/Orianna.png",
+    "source_name": "Orianna",
+    "aliases": [
+      "Orianna",
+      "オリアナ",
+      "发条"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "含羞蓓蕾": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Lilting Lullaby",
+    "ultimate_cd": [
+      100,
+      85,
+      70
+    ],
+    "icon": "icons/heroes/Lillia.png",
+    "source_name": "Lillia",
+    "aliases": [
+      "Lillia",
+      "リリア"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "唤潮鲛姬": {
+    "roles": [
+      "SUP"
+    ],
+    "ultimate_name": "Tidal Wave",
+    "ultimate_cd": [
+      75,
+      70,
+      65
+    ],
+    "icon": "icons/heroes/Nami.png",
+    "source_name": "Nami",
+    "aliases": [
+      "Nami",
+      "ナミ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "圣枪游侠": {
+    "roles": [
+      "ADC"
+    ],
+    "ultimate_name": "The Culling",
+    "ultimate_cd": [
+      70,
+      65,
+      60
+    ],
+    "icon": "icons/heroes/Lucian.png",
+    "source_name": "Lucian",
+    "aliases": [
+      "Lucian",
+      "ルシアン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "圣锤之毅": {
+    "roles": [
+      "TOP",
+      "JG"
+    ],
+    "ultimate_name": "Keeper's Verdict",
+    "ultimate_cd": [
+      90,
+      80,
+      70
+    ],
+    "icon": "icons/heroes/Poppy.png",
+    "source_name": "Poppy",
+    "aliases": [
+      "Poppy",
+      "ポッピー"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "基兰": {
+    "roles": [
+      "SUP"
+    ],
+    "ultimate_name": "Chronoshift",
+    "ultimate_cd": [
+      100,
+      85,
+      70
+    ],
+    "icon": "icons/heroes/Zilean.png",
+    "source_name": "Zilean",
+    "aliases": [
+      "Zilean",
+      "ジリアン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "堕落天使": {
+    "roles": [
+      "JG",
+      "MID",
+      "SUP"
+    ],
+    "ultimate_name": "Soul Shackles",
+    "ultimate_cd": [
+      75,
+      65,
+      55
+    ],
+    "icon": "icons/heroes/Morgana.png",
+    "source_name": "Morgana",
+    "aliases": [
+      "Morgana",
+      "モルガナ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "塔莉垭": {
+    "roles": [
+      "JG",
+      "MID"
+    ],
+    "ultimate_name": "Weaver's Wall",
+    "ultimate_cd": [
+      94,
+      85,
+      75
+    ],
+    "icon": "icons/heroes/Taliyah.png",
+    "source_name": "Taliyah",
+    "aliases": [
+      "Taliyah",
+      "タリヤ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "复仇之矛": {
+    "roles": [
+      "ADC"
+    ],
+    "ultimate_name": "Fate's Call",
+    "ultimate_cd": [
+      60,
+      55,
+      50
+    ],
+    "icon": "icons/heroes/Kalista.png",
+    "source_name": "Kalista",
+    "aliases": [
+      "Kalista",
+      "カリスタ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "复仇焰魂": {
+    "roles": [
+      "MID",
+      "SUP"
+    ],
+    "ultimate_name": "Pyroclasm",
+    "ultimate_cd": [
+      70,
+      65,
+      60
+    ],
+    "icon": "icons/heroes/Brand.png",
+    "source_name": "Brand",
+    "aliases": [
+      "Brand",
+      "ブランド"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "大发明家": {
+    "roles": [
+      "MID"
+    ],
+    "ultimate_name": "UPGRADE!!!",
+    "ultimate_cd": [
+      75,
+      66,
+      56
+    ],
+    "icon": "icons/heroes/Heimerdinger.png",
+    "source_name": "Heimerdinger",
+    "aliases": [
+      "Heimerdinger",
+      "ハイマーディンガー"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "天启者": {
+    "roles": [
+      "SUP"
+    ],
+    "ultimate_name": "Transcendent Embrace",
+    "ultimate_cd": [
+      70,
+      65,
+      60
+    ],
+    "icon": "icons/heroes/Karma.png",
+    "source_name": "Karma",
+    "aliases": [
+      "Karma",
+      "カルマ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "奎桑提": {
+    "roles": [
+      "TOP"
+    ],
+    "ultimate_name": "All Out",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/KSante.png",
+    "source_name": "K'Sante",
+    "aliases": [
+      "K'Sante",
+      "カ・サンテ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "安蓓萨": {
+    "roles": [
+      "TOP",
+      "JG"
+    ],
+    "ultimate_name": "Public Execution",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/Ambessa.png",
+    "source_name": "Ambessa",
+    "aliases": [
+      "Ambessa",
+      "アンベッサ",
+      "安蓓萨"
+    ],
+    "ultimate_cd_source": "manual_wildrift_7.2"
+  },
+  "寒冰射手": {
+    "roles": [
+      "ADC"
+    ],
+    "ultimate_name": "Enchanted Crystal Arrow",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/Ashe.png",
+    "source_name": "Ashe",
+    "aliases": [
+      "Ashe",
+      "アッシュ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "封魔剑魂": {
+    "roles": [
+      "TOP",
+      "JG",
+      "MID"
+    ],
+    "ultimate_name": "Fate Sealed",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/Yone.png",
+    "source_name": "Yone",
+    "aliases": [
+      "Yone",
+      "ヨネ",
+      "永恩"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "尤娜拉": {
+    "roles": [
+      "ADC"
+    ],
+    "ultimate_name": "Transcend One's Self",
+    "ultimate_cd": [
+      100,
+      90,
+      80
+    ],
+    "icon": "icons/heroes/Yunara.png",
+    "source_name": "Yunara",
+    "aliases": [
+      "Yunara",
+      "ユナラ",
+      "尤娜拉",
+      "芸阿娜"
+    ],
+    "ultimate_cd_source": "manual_wildrift_7.2"
+  },
+  "山隐之焰": {
+    "roles": [
+      "TOP",
+      "SUP"
+    ],
+    "ultimate_name": "Call of the Forge God",
+    "ultimate_cd": [
+      90,
+      80,
+      70
+    ],
+    "icon": "icons/heroes/Ornn.png",
+    "source_name": "Ornn",
+    "aliases": [
+      "Ornn",
+      "オーン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "幻翎": {
+    "roles": [
+      "SUP"
+    ],
+    "ultimate_name": "The Quickness",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/Rakan.png",
+    "source_name": "Rakan",
+    "aliases": [
+      "Rakan",
+      "ラカン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "弗雷尔卓德之心": {
+    "roles": [
+      "SUP"
+    ],
+    "ultimate_name": "Glacial Fissure",
+    "ultimate_cd": [
+      75,
+      70,
+      65
+    ],
+    "icon": "icons/heroes/Braum.png",
+    "source_name": "Braum",
+    "aliases": [
+      "Braum",
+      "ブラウム"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "影哨": {
+    "roles": [
+      "MID"
+    ],
+    "ultimate_name": "Comeuppance",
+    "ultimate_cd": [
+      65,
+      60,
+      55
+    ],
+    "icon": "icons/heroes/Akshan.png",
+    "source_name": "Akshan",
+    "aliases": [
+      "Akshan",
+      "アクシャン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "影流之主": {
+    "roles": [
+      "JG",
+      "MID"
+    ],
+    "ultimate_name": "Death Mark",
+    "ultimate_cd": [
+      85,
+      70,
+      55
+    ],
+    "icon": "icons/heroes/Zed.png",
+    "source_name": "Zed",
+    "aliases": [
+      "Zed",
+      "ゼド",
+      "劫"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "影流之镰": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Umbral Trespass: Shadow Assassin",
+    "ultimate_cd": [
+      59,
+      52,
+      44
+    ],
+    "icon": "icons/heroes/Kayn.png",
+    "source_name": "Kayn",
+    "aliases": [
+      "Kayn",
+      "ケイン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "德玛西亚之力": {
+    "roles": [
+      "TOP"
+    ],
+    "ultimate_name": "Demacian Justice",
+    "ultimate_cd": [
+      70,
+      65,
+      60
+    ],
+    "icon": "icons/heroes/Garen.png",
+    "source_name": "Garen",
+    "aliases": [
+      "Garen",
+      "ガレン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "德玛西亚皇子": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Cataclysm",
+    "ultimate_cd": [
+      70,
+      65,
+      60
+    ],
+    "icon": "icons/heroes/JarvanIV.png",
+    "source_name": "Jarvan IV",
+    "aliases": [
+      "Jarvan IV",
+      "ジャーヴァンⅣ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "惩戒之箭": {
+    "roles": [
+      "ADC"
+    ],
+    "ultimate_name": "Chain of Corruption",
+    "ultimate_cd": [
+      75,
+      65,
+      55
+    ],
+    "icon": "icons/heroes/Varus.png",
+    "source_name": "Varus",
+    "aliases": [
+      "Varus",
+      "ヴァルス"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "愁云使者": {
+    "roles": [
+      "MID"
+    ],
+    "ultimate_name": "Shadow Surge",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/Vex.png",
+    "source_name": "Vex",
+    "aliases": [
+      "Vex",
+      "ヴェックス"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "戏命师": {
+    "roles": [
+      "ADC"
+    ],
+    "ultimate_name": "Curtain Call",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/Jhin.png",
+    "source_name": "Jhin",
+    "aliases": [
+      "Jhin",
+      "ジン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "战争之影": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Onslaught of Shadows",
+    "ultimate_cd": [
+      100,
+      85,
+      70
+    ],
+    "icon": "icons/heroes/Hecarim.png",
+    "source_name": "Hecarim",
+    "aliases": [
+      "Hecarim",
+      "ヘカリム"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "战争女神": {
+    "roles": [
+      "ADC"
+    ],
+    "ultimate_name": "On The Hunt",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/Sivir.png",
+    "source_name": "Sivir",
+    "aliases": [
+      "Sivir",
+      "シヴィア"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "扭曲树精": {
+    "roles": [
+      "TOP",
+      "SUP"
+    ],
+    "ultimate_name": "Nature's Grasp",
+    "ultimate_cd": [
+      80,
+      75,
+      70
+    ],
+    "icon": "icons/heroes/Maokai.png",
+    "source_name": "Maokai",
+    "aliases": [
+      "Maokai",
+      "マオカイ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "披甲龙龟": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Soaring Slam",
+    "ultimate_cd": [
+      70,
+      60,
+      50
+    ],
+    "icon": "icons/heroes/Rammus.png",
+    "source_name": "Rammus",
+    "aliases": [
+      "Rammus",
+      "ラムス"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "探险家": {
+    "roles": [
+      "ADC"
+    ],
+    "ultimate_name": "Trueshot Barrage",
+    "ultimate_cd": [
+      70,
+      65,
+      60
+    ],
+    "icon": "icons/heroes/Ezreal.png",
+    "source_name": "Ezreal",
+    "aliases": [
+      "Ezreal",
+      "エズリアル"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "放逐之刃": {
+    "roles": [
+      "TOP",
+      "JG"
+    ],
+    "ultimate_name": "Blade of the Exile",
+    "ultimate_cd": [
+      75,
+      60,
+      45
+    ],
+    "icon": "icons/heroes/Riven.png",
+    "source_name": "Riven",
+    "aliases": [
+      "Riven",
+      "リヴェン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "斯莫德": {
+    "roles": [
+      "MID",
+      "ADC"
+    ],
+    "ultimate_name": "MMOOOMMMM!",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/Smolder.png",
+    "source_name": "Smolder",
+    "aliases": [
+      "Smolder",
+      "スモルダー"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "无双剑姬": {
+    "roles": [
+      "TOP"
+    ],
+    "ultimate_name": "Grand Challenge",
+    "ultimate_cd": [
+      70,
+      60,
+      50
+    ],
+    "icon": "icons/heroes/Fiora.png",
+    "source_name": "Fiora",
+    "aliases": [
+      "Fiora",
+      "フィオラ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "无极剑圣": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Highlander",
+    "ultimate_cd": [
+      70,
+      65,
+      60
+    ],
+    "icon": "icons/heroes/MasterYi.png",
+    "source_name": "Master Yi",
+    "aliases": [
+      "Master Yi",
+      "マスター・イー"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "无畏战车": {
+    "roles": [
+      "TOP"
+    ],
+    "ultimate_name": "Fear Beyond Death",
+    "ultimate_cd": [
+      60,
+      55,
+      50
+    ],
+    "icon": "icons/heroes/Urgot.png",
+    "source_name": "Urgot",
+    "aliases": [
+      "Urgot",
+      "アーゴット"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "时间刺客": {
+    "roles": [
+      "JG",
+      "MID"
+    ],
+    "ultimate_name": "Chronobreak",
+    "ultimate_cd": [
+      80,
+      60,
+      40
+    ],
+    "icon": "icons/heroes/Ekko.png",
+    "source_name": "Ekko",
+    "aliases": [
+      "Ekko",
+      "エコー"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "星界游神": {
+    "roles": [
+      "SUP"
+    ],
+    "ultimate_name": "Tempered Fate",
+    "ultimate_cd": [
+      75,
+      65,
+      55
+    ],
+    "icon": "icons/heroes/Bard.png",
+    "source_name": "Bard",
+    "aliases": [
+      "Bard",
+      "バード"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "星籁歌姬": {
+    "roles": [
+      "MID",
+      "SUP"
+    ],
+    "ultimate_name": "Encore",
+    "ultimate_cd": [
+      105,
+      90,
+      75
+    ],
+    "icon": "icons/heroes/Seraphine.png",
+    "source_name": "Seraphine",
+    "aliases": [
+      "Seraphine",
+      "セラフィーン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "暗夜猎手": {
+    "roles": [
+      "ADC"
+    ],
+    "ultimate_name": "Final Hour",
+    "ultimate_cd": [
+      70,
+      65,
+      60
+    ],
+    "icon": "icons/heroes/Vayne.png",
+    "source_name": "Vayne",
+    "aliases": [
+      "Vayne",
+      "ヴェイン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "暗裔剑魔": {
+    "roles": [
+      "TOP",
+      "JG"
+    ],
+    "ultimate_name": "World Ender",
+    "ultimate_cd": [
+      75,
+      65,
+      55
+    ],
+    "icon": "icons/heroes/Aatrox.png",
+    "source_name": "Aatrox",
+    "aliases": [
+      "Aatrox",
+      "エイトロックス"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "暗黑元首": {
+    "roles": [
+      "MID"
+    ],
+    "ultimate_name": "Unleashed Power",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/Syndra.png",
+    "source_name": "Syndra",
+    "aliases": [
+      "Syndra",
+      "シンドラ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "暮光之眼": {
+    "roles": [
+      "TOP"
+    ],
+    "ultimate_name": "Stand United",
+    "ultimate_cd": [
+      110,
+      100,
+      90
+    ],
+    "icon": "icons/heroes/Shen.png",
+    "source_name": "Shen",
+    "aliases": [
+      "Shen",
+      "シェン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "暮光星灵": {
+    "roles": [
+      "MID"
+    ],
+    "ultimate_name": "Portal Jump",
+    "ultimate_cd": [
+      11,
+      8,
+      5
+    ],
+    "icon": "icons/heroes/Zoe.png",
+    "source_name": "Zoe",
+    "aliases": [
+      "Zoe",
+      "ゾーイ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "暴走萝莉": {
+    "roles": [
+      "ADC"
+    ],
+    "ultimate_name": "Super Mega Death Rocket!",
+    "ultimate_cd": [
+      50,
+      45,
+      40
+    ],
+    "icon": "icons/heroes/Jinx.png",
+    "source_name": "Jinx",
+    "aliases": [
+      "Jinx",
+      "ジンクス",
+      "金克丝"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "曙光女神": {
+    "roles": [
+      "SUP"
+    ],
+    "ultimate_name": "Solar Flare",
+    "ultimate_cd": [
+      55,
+      45,
+      35
+    ],
+    "icon": "icons/heroes/Leona.png",
+    "source_name": "Leona",
+    "aliases": [
+      "Leona",
+      "レオナ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "未来守护者": {
+    "roles": [
+      "TOP",
+      "MID"
+    ],
+    "ultimate_name": "Mercury Cannon / Mercury Hammer",
+    "ultimate_cd": [
+      5,
+      5,
+      5
+    ],
+    "icon": "icons/heroes/Jayce.png",
+    "source_name": "Jayce",
+    "aliases": [
+      "Jayce",
+      "ジェイス"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "机械公敌": {
+    "roles": [
+      "TOP"
+    ],
+    "ultimate_name": "The Equalizer",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/Rumble.png",
+    "source_name": "Rumble",
+    "aliases": [
+      "Rumble",
+      "ランブル"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "梅尔": {
+    "roles": [
+      "MID"
+    ],
+    "ultimate_name": "Golden Eclipse",
+    "ultimate_cd": [
+      95,
+      80,
+      65
+    ],
+    "icon": "icons/heroes/Mel.png",
+    "source_name": "Mel",
+    "aliases": [
+      "Mel",
+      "メル"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "正义天使": {
+    "roles": [
+      "TOP",
+      "MID"
+    ],
+    "ultimate_name": "Divine Judgment",
+    "ultimate_cd": [
+      100,
+      90,
+      80
+    ],
+    "icon": "icons/heroes/Kayle.png",
+    "source_name": "Kayle",
+    "aliases": [
+      "Kayle",
+      "ケイル"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "正义巨像": {
+    "roles": [
+      "MID",
+      "SUP"
+    ],
+    "ultimate_name": "Hero's Entrance",
+    "ultimate_cd": [
+      90,
+      80,
+      70
+    ],
+    "icon": "icons/heroes/Galio.png",
+    "source_name": "Galio",
+    "aliases": [
+      "Galio",
+      "ガリオ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "武器大师": {
+    "roles": [
+      "TOP"
+    ],
+    "ultimate_name": "Grandmaster-at-Arms",
+    "ultimate_cd": [
+      55,
+      55,
+      55
+    ],
+    "icon": "icons/heroes/Jax.png",
+    "source_name": "Jax",
+    "aliases": [
+      "Jax",
+      "ジャックス"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "殇之木乃伊": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Curse of the Sad Mummy",
+    "ultimate_cd": [
+      105,
+      95,
+      85
+    ],
+    "icon": "icons/heroes/Amumu.png",
+    "source_name": "Amumu",
+    "aliases": [
+      "Amumu",
+      "アムム"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "永恒梦魇": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Paranoia",
+    "ultimate_cd": [
+      110,
+      90,
+      70
+    ],
+    "icon": "icons/heroes/Nocturne.png",
+    "source_name": "Nocturne",
+    "aliases": [
+      "Nocturne",
+      "ノクターン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "永猎双子": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Lamb's Respite",
+    "ultimate_cd": [
+      105,
+      90,
+      75
+    ],
+    "icon": "icons/heroes/Kindred.png",
+    "source_name": "Kindred",
+    "aliases": [
+      "Kindred",
+      "キンドレッド"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "沙漠死神": {
+    "roles": [
+      "TOP"
+    ],
+    "ultimate_name": "Fury of the Sands",
+    "ultimate_cd": [
+      75,
+      70,
+      65
+    ],
+    "icon": "icons/heroes/Nasus.png",
+    "source_name": "Nasus",
+    "aliases": [
+      "Nasus",
+      "ナサス"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "沙漠玫瑰": {
+    "roles": [
+      "ADC"
+    ],
+    "ultimate_name": "Inferno Trigger",
+    "ultimate_cd": [
+      8,
+      8,
+      8
+    ],
+    "icon": "icons/heroes/Samira.png",
+    "source_name": "Samira",
+    "aliases": [
+      "Samira",
+      "サミーラ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "法外狂徒": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Collateral Damage",
+    "ultimate_cd": [
+      75,
+      60,
+      45
+    ],
+    "icon": "icons/heroes/Graves.png",
+    "source_name": "Graves",
+    "aliases": [
+      "Graves",
+      "グレイブス"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "涤魂圣枪": {
+    "roles": [
+      "SUP"
+    ],
+    "ultimate_name": "Dawning Shadow",
+    "ultimate_cd": [
+      85,
+      80,
+      75
+    ],
+    "icon": "icons/heroes/Senna.png",
+    "source_name": "Senna",
+    "aliases": [
+      "Senna",
+      "セナ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "深海泰坦": {
+    "roles": [
+      "TOP",
+      "JG",
+      "SUP"
+    ],
+    "ultimate_name": "Depth Charge",
+    "ultimate_cd": [
+      70,
+      60,
+      50
+    ],
+    "icon": "icons/heroes/Nautilus.png",
+    "source_name": "Nautilus",
+    "aliases": [
+      "Nautilus",
+      "ノーチラス"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "深渊巨口": {
+    "roles": [
+      "ADC"
+    ],
+    "ultimate_name": "Living Artillery",
+    "ultimate_cd": [
+      2,
+      1,
+      1
+    ],
+    "icon": "icons/heroes/KogMaw.png",
+    "source_name": "Kog'Maw",
+    "aliases": [
+      "Kog'Maw",
+      "KogMaw",
+      "コグ＝マウ",
+      "大嘴"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "潮汐海灵": {
+    "roles": [
+      "JG",
+      "MID"
+    ],
+    "ultimate_name": "Chum the Waters",
+    "ultimate_cd": [
+      85,
+      70,
+      55
+    ],
+    "icon": "icons/heroes/Fizz.png",
+    "source_name": "Fizz",
+    "aliases": [
+      "Fizz",
+      "フィズ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "灵罗娃娃": {
+    "roles": [
+      "TOP"
+    ],
+    "ultimate_name": "Needlework",
+    "ultimate_cd": [
+      75,
+      65,
+      55
+    ],
+    "icon": "icons/heroes/Gwen.png",
+    "source_name": "Gwen",
+    "aliases": [
+      "Gwen",
+      "グウェン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "炼金术士": {
+    "roles": [
+      "TOP"
+    ],
+    "ultimate_name": "Insanity Potion",
+    "ultimate_cd": [
+      70,
+      65,
+      60
+    ],
+    "icon": "icons/heroes/Singed.png",
+    "source_name": "Singed",
+    "aliases": [
+      "Singed",
+      "シンジド"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "熔岩巨兽": {
+    "roles": [
+      "TOP"
+    ],
+    "ultimate_name": "Unstoppable Force",
+    "ultimate_cd": [
+      75,
+      70,
+      65
+    ],
+    "icon": "icons/heroes/Malphite.png",
+    "source_name": "Malphite",
+    "aliases": [
+      "Malphite",
+      "マルファイト"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "爆破鬼才": {
+    "roles": [
+      "MID"
+    ],
+    "ultimate_name": "Mega Inferno Bomb",
+    "ultimate_cd": [
+      85,
+      75,
+      65
+    ],
+    "icon": "icons/heroes/Ziggs.png",
+    "source_name": "Ziggs",
+    "aliases": [
+      "Ziggs",
+      "ジグス"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "牛头酋长": {
+    "roles": [
+      "SUP"
+    ],
+    "ultimate_name": "Unbreakable Will",
+    "ultimate_cd": [
+      75,
+      65,
+      55
+    ],
+    "icon": "icons/heroes/Alistar.png",
+    "source_name": "Alistar",
+    "aliases": [
+      "Alistar",
+      "アリスター"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "狂战士": {
+    "roles": [
+      "TOP",
+      "JG"
+    ],
+    "ultimate_name": "Ragnarok",
+    "ultimate_cd": [
+      60,
+      55,
+      50
+    ],
+    "icon": "icons/heroes/Olaf.png",
+    "source_name": "Olaf",
+    "aliases": [
+      "Olaf",
+      "オラフ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "狂暴之心": {
+    "roles": [
+      "TOP",
+      "MID"
+    ],
+    "ultimate_name": "Slicing Maelstrom",
+    "ultimate_cd": [
+      80,
+      75,
+      70
+    ],
+    "icon": "icons/heroes/Kennen.png",
+    "source_name": "Kennen",
+    "aliases": [
+      "Kennen",
+      "ケネン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "狂野女猎手": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Aspect Of The Cougar",
+    "ultimate_cd": [
+      3,
+      3,
+      3
+    ],
+    "icon": "icons/heroes/Nidalee.png",
+    "source_name": "Nidalee",
+    "aliases": [
+      "Nidalee",
+      "ニダリー"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "猩红收割者": {
+    "roles": [
+      "MID"
+    ],
+    "ultimate_name": "Hemoplague",
+    "ultimate_cd": [
+      90,
+      90,
+      90
+    ],
+    "icon": "icons/heroes/Vladimir.png",
+    "source_name": "Vladimir",
+    "aliases": [
+      "Vladimir",
+      "ブラッドミア"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "琴瑟仙女": {
+    "roles": [
+      "SUP"
+    ],
+    "ultimate_name": "Crescendo",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/Sona.png",
+    "source_name": "Sona",
+    "aliases": [
+      "Sona",
+      "ソナ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "疾风剑豪": {
+    "roles": [
+      "TOP",
+      "MID"
+    ],
+    "ultimate_name": "Last Breath",
+    "ultimate_cd": [
+      50,
+      40,
+      30
+    ],
+    "icon": "icons/heroes/Yasuo.png",
+    "source_name": "Yasuo",
+    "aliases": [
+      "Yasuo",
+      "ヤスオ",
+      "亚索"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "痛苦之拥": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Last Caress",
+    "ultimate_cd": [
+      90,
+      75,
+      60
+    ],
+    "icon": "icons/heroes/Evelynn.png",
+    "source_name": "Evelynn",
+    "aliases": [
+      "Evelynn",
+      "イブリン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "瘟疫之源": {
+    "roles": [
+      "ADC"
+    ],
+    "ultimate_name": "Spray and Pray",
+    "ultimate_cd": [
+      70,
+      65,
+      60
+    ],
+    "icon": "icons/heroes/Twitch.png",
+    "source_name": "Twitch",
+    "aliases": [
+      "Twitch",
+      "トゥイッチ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "皎月女神": {
+    "roles": [
+      "JG",
+      "MID"
+    ],
+    "ultimate_name": "Moonfall",
+    "ultimate_cd": [
+      70,
+      65,
+      60
+    ],
+    "icon": "icons/heroes/Diana.png",
+    "source_name": "Diana",
+    "aliases": [
+      "Diana",
+      "ダイアナ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "皮城女警": {
+    "roles": [
+      "ADC"
+    ],
+    "ultimate_name": "Ace in the Hole",
+    "ultimate_cd": [
+      65,
+      55,
+      45
+    ],
+    "icon": "icons/heroes/Caitlyn.png",
+    "source_name": "Caitlyn",
+    "aliases": [
+      "Caitlyn",
+      "ケイトリン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "皮城执法官": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Assault and Battery",
+    "ultimate_cd": [
+      60,
+      55,
+      50
+    ],
+    "icon": "icons/heroes/Vi.png",
+    "source_name": "Vi",
+    "aliases": [
+      "Vi",
+      "ヴァイ",
+      "蔚"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "盲僧": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Dragon's Rage",
+    "ultimate_cd": [
+      70,
+      60,
+      50
+    ],
+    "icon": "icons/heroes/LeeSin.png",
+    "source_name": "Lee Sin",
+    "aliases": [
+      "Lee Sin",
+      "リー・シン",
+      "李青",
+      "瞎子"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "破败之王": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Heartbreaker",
+    "ultimate_cd": [
+      90,
+      75,
+      60
+    ],
+    "icon": "icons/heroes/Viego.png",
+    "source_name": "Viego",
+    "aliases": [
+      "Viego",
+      "ヴィエゴ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "祖安怒兽": {
+    "roles": [
+      "TOP",
+      "JG"
+    ],
+    "ultimate_name": "Infinite Duress",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/Warwick.png",
+    "source_name": "Warwick",
+    "aliases": [
+      "Warwick",
+      "ワーウィック"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "祖安狂人": {
+    "roles": [
+      "TOP"
+    ],
+    "ultimate_name": "Maximum Dosage",
+    "ultimate_cd": [
+      70,
+      65,
+      60
+    ],
+    "icon": "icons/heroes/DrMundo.png",
+    "source_name": "Dr. Mundo",
+    "aliases": [
+      "Dr. Mundo",
+      "ドクター・ムンド"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "祖安花火": {
+    "roles": [
+      "ADC"
+    ],
+    "ultimate_name": "Lightning Crash",
+    "ultimate_cd": [
+      70,
+      65,
+      60
+    ],
+    "icon": "icons/heroes/Zeri.png",
+    "source_name": "Zeri",
+    "aliases": [
+      "Zeri",
+      "ゼリ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "离群之刺": {
+    "roles": [
+      "TOP",
+      "MID"
+    ],
+    "ultimate_name": "Perfect Execution",
+    "ultimate_cd": [
+      85,
+      65,
+      45
+    ],
+    "icon": "icons/heroes/Akali.png",
+    "source_name": "Akali",
+    "aliases": [
+      "Akali",
+      "アカリ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "符文法师": {
+    "roles": [
+      "TOP",
+      "MID"
+    ],
+    "ultimate_name": "Realm Warp",
+    "ultimate_cd": [
+      110,
+      95,
+      80
+    ],
+    "icon": "icons/heroes/Ryze.png",
+    "source_name": "Ryze",
+    "aliases": [
+      "Ryze",
+      "ライズ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "米利欧": {
+    "roles": [
+      "SUP"
+    ],
+    "ultimate_name": "Breath of Life",
+    "ultimate_cd": [
+      100,
+      90,
+      80
+    ],
+    "icon": "icons/heroes/Milio.png",
+    "source_name": "Milio",
+    "aliases": [
+      "Milio",
+      "ミリオ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "维克兹": {
+    "roles": [
+      "MID"
+    ],
+    "ultimate_name": "Life Form Disintegration Ray",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/Velkoz.png",
+    "source_name": "Vel'Koz",
+    "aliases": [
+      "Vel'Koz",
+      "ヴェル＝コズ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "维克托": {
+    "roles": [
+      "MID"
+    ],
+    "ultimate_name": "Chaos Storm",
+    "ultimate_cd": [
+      75,
+      65,
+      55
+    ],
+    "icon": "icons/heroes/Viktor.png",
+    "source_name": "Viktor",
+    "aliases": [
+      "Viktor",
+      "ビクター"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "腕豪": {
+    "roles": [
+      "TOP"
+    ],
+    "ultimate_name": "The Show Stopper",
+    "ultimate_cd": [
+      70,
+      65,
+      60
+    ],
+    "icon": "icons/heroes/Sett.png",
+    "source_name": "Sett",
+    "aliases": [
+      "Sett",
+      "セト"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "芮尔": {
+    "roles": [
+      "SUP"
+    ],
+    "ultimate_name": "Magnet Storm",
+    "ultimate_cd": [
+      75,
+      70,
+      65
+    ],
+    "icon": "icons/heroes/Rell.png",
+    "source_name": "Rell",
+    "aliases": [
+      "Rell",
+      "レル"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "英勇投弹手": {
+    "roles": [
+      "ADC"
+    ],
+    "ultimate_name": "Missile Barrage",
+    "ultimate_cd": [
+      2,
+      2,
+      2
+    ],
+    "icon": "icons/heroes/Corki.png",
+    "source_name": "Corki",
+    "aliases": [
+      "Corki",
+      "コーキ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "荆棘之兴": {
+    "roles": [
+      "MID",
+      "SUP"
+    ],
+    "ultimate_name": "Stranglethorns",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/Zyra.png",
+    "source_name": "Zyra",
+    "aliases": [
+      "Zyra",
+      "ザイラ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "荒漠屠夫": {
+    "roles": [
+      "TOP"
+    ],
+    "ultimate_name": "Dominus",
+    "ultimate_cd": [
+      75,
+      70,
+      65
+    ],
+    "icon": "icons/heroes/Renekton.png",
+    "source_name": "Renekton",
+    "aliases": [
+      "Renekton",
+      "レネクトン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "荣耀行刑官": {
+    "roles": [
+      "ADC"
+    ],
+    "ultimate_name": "Whirling Death",
+    "ultimate_cd": [
+      70,
+      65,
+      60
+    ],
+    "icon": "icons/heroes/Draven.png",
+    "source_name": "Draven",
+    "aliases": [
+      "Draven",
+      "ドレイヴン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "蒸汽机器人": {
+    "roles": [
+      "SUP"
+    ],
+    "ultimate_name": "Static Field",
+    "ultimate_cd": [
+      55,
+      35,
+      15
+    ],
+    "icon": "icons/heroes/Blitzcrank.png",
+    "source_name": "Blitzcrank",
+    "aliases": [
+      "Blitzcrank",
+      "ブリッツクランク"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "虚空之女": {
+    "roles": [
+      "ADC"
+    ],
+    "ultimate_name": "Killer Instinct",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/Kaisa.png",
+    "source_name": "Kai'Sa",
+    "aliases": [
+      "Kai'Sa",
+      "Kaisa",
+      "カイ＝サ",
+      "卡莎"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "虚空掠夺者": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Void Assault",
+    "ultimate_cd": [
+      75,
+      65,
+      55
+    ],
+    "icon": "icons/heroes/Khazix.png",
+    "source_name": "Kha'Zix",
+    "aliases": [
+      "Kha'Zix",
+      "Khazix",
+      "カ＝ジックス",
+      "螳螂"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "虚空行者": {
+    "roles": [
+      "MID"
+    ],
+    "ultimate_name": "Riftwalk",
+    "ultimate_cd": [
+      5,
+      4,
+      2
+    ],
+    "icon": "icons/heroes/Kassadin.png",
+    "source_name": "Kassadin",
+    "aliases": [
+      "Kassadin",
+      "カサディン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "蛮族之王": {
+    "roles": [
+      "TOP",
+      "JG"
+    ],
+    "ultimate_name": "Undying Rage",
+    "ultimate_cd": [
+      90,
+      80,
+      70
+    ],
+    "icon": "icons/heroes/Tryndamere.png",
+    "source_name": "Tryndamere",
+    "aliases": [
+      "Tryndamere",
+      "トリンダメア"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "血港鬼影": {
+    "roles": [
+      "SUP"
+    ],
+    "ultimate_name": "Death from Below",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/Pyke.png",
+    "source_name": "Pyke",
+    "aliases": [
+      "Pyke",
+      "パイク"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "诺克萨斯之手": {
+    "roles": [
+      "TOP"
+    ],
+    "ultimate_name": "Noxian Guillotine",
+    "ultimate_cd": [
+      70,
+      65,
+      60
+    ],
+    "icon": "icons/heroes/Darius.png",
+    "source_name": "Darius",
+    "aliases": [
+      "Darius",
+      "ダリウス"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "诺克萨斯统领": {
+    "roles": [
+      "MID",
+      "SUP"
+    ],
+    "ultimate_name": "Demonic Ascension",
+    "ultimate_cd": [
+      75,
+      65,
+      55
+    ],
+    "icon": "icons/heroes/Swain.png",
+    "source_name": "Swain",
+    "aliases": [
+      "Swain",
+      "スウェイン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "诺拉": {
+    "roles": [
+      "MID"
+    ],
+    "ultimate_name": "Portalpalooza!",
+    "ultimate_cd": [
+      105,
+      95,
+      95
+    ],
+    "icon": "icons/heroes/Norra.png",
+    "source_name": "Norra",
+    "aliases": [
+      "Norra",
+      "ノーラ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "赏金猎人": {
+    "roles": [
+      "ADC"
+    ],
+    "ultimate_name": "Bullet Time",
+    "ultimate_cd": [
+      70,
+      65,
+      60
+    ],
+    "icon": "icons/heroes/MissFortune.png",
+    "source_name": "Miss Fortune",
+    "aliases": [
+      "Miss Fortune",
+      "ミス・フォーチュン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "赵信": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Crescent Guard",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/XinZhao.png",
+    "source_name": "Xin Zhao",
+    "aliases": [
+      "Xin Zhao",
+      "XinZhao",
+      "シン・ジャオ",
+      "德邦总管"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "迅捷斥候": {
+    "roles": [
+      "TOP",
+      "MID"
+    ],
+    "ultimate_name": "Noxious Trap",
+    "ultimate_cd": [
+      1,
+      1,
+      1
+    ],
+    "icon": "icons/heroes/Teemo.png",
+    "source_name": "Teemo",
+    "aliases": [
+      "Teemo",
+      "ティーモ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "远古恐惧": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Crowstorm",
+    "ultimate_cd": [
+      100,
+      80,
+      60
+    ],
+    "icon": "icons/heroes/Fiddlesticks.png",
+    "source_name": "Fiddlesticks",
+    "aliases": [
+      "Fiddlesticks",
+      "フィドルスティックス",
+      "稻草人"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "迷失之牙": {
+    "roles": [
+      "TOP"
+    ],
+    "ultimate_name": "GNAR!",
+    "ultimate_cd": [
+      60,
+      45,
+      30
+    ],
+    "icon": "icons/heroes/Gnar.png",
+    "source_name": "Gnar",
+    "aliases": [
+      "Gnar",
+      "ナー"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "逆羽": {
+    "roles": [
+      "ADC"
+    ],
+    "ultimate_name": "Featherstorm",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/Xayah.png",
+    "source_name": "Xayah",
+    "aliases": [
+      "Xayah",
+      "ザヤ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "邪恶小法师": {
+    "roles": [
+      "MID"
+    ],
+    "ultimate_name": "Primordial Burst",
+    "ultimate_cd": [
+      60,
+      55,
+      50
+    ],
+    "icon": "icons/heroes/Veigar.png",
+    "source_name": "Veigar",
+    "aliases": [
+      "Veigar",
+      "ベイガー"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "酒桶": {
+    "roles": [
+      "JG",
+      "MID"
+    ],
+    "ultimate_name": "Explosive Cask",
+    "ultimate_cd": [
+      85,
+      70,
+      55
+    ],
+    "icon": "icons/heroes/Gragas.png",
+    "source_name": "Gragas",
+    "aliases": [
+      "Gragas",
+      "グラガス"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "铁铠冥魂": {
+    "roles": [
+      "TOP"
+    ],
+    "ultimate_name": "Realm of Death",
+    "ultimate_cd": [
+      105,
+      90,
+      75
+    ],
+    "icon": "icons/heroes/Mordekaiser.png",
+    "source_name": "Mordekaiser",
+    "aliases": [
+      "Mordekaiser",
+      "モルデカイザー"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "铸星龙王": {
+    "roles": [
+      "MID"
+    ],
+    "ultimate_name": "Falling Star/ The Skies Descend",
+    "ultimate_cd": [
+      80,
+      75,
+      70
+    ],
+    "icon": "icons/heroes/AurelionSol.png",
+    "source_name": "Aurelion Sol",
+    "aliases": [
+      "Aurelion Sol",
+      "オレリオン・ソル"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "雪原双子": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Absolute Zero",
+    "ultimate_cd": [
+      70,
+      65,
+      60
+    ],
+    "icon": "icons/heroes/Nunu.png",
+    "source_name": "Nunu & Willump",
+    "aliases": [
+      "Nunu & Willump",
+      "ヌヌ＆ウィルンプ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "青钢影": {
+    "roles": [
+      "TOP",
+      "JG"
+    ],
+    "ultimate_name": "Hextech Ultimatum",
+    "ultimate_cd": [
+      90,
+      80,
+      70
+    ],
+    "icon": "icons/heroes/Camille.png",
+    "source_name": "Camille",
+    "aliases": [
+      "Camille",
+      "カミール"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "风暴之怒": {
+    "roles": [
+      "SUP"
+    ],
+    "ultimate_name": "Monsoon",
+    "ultimate_cd": [
+      80,
+      75,
+      70
+    ],
+    "icon": "icons/heroes/Janna.png",
+    "source_name": "Janna",
+    "aliases": [
+      "Janna",
+      "ジャンナ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "魂锁典狱长": {
+    "roles": [
+      "SUP"
+    ],
+    "ultimate_name": "The Box",
+    "ultimate_cd": [
+      85,
+      80,
+      75
+    ],
+    "icon": "icons/heroes/Thresh.png",
+    "source_name": "Thresh",
+    "aliases": [
+      "Thresh",
+      "スレッシュ",
+      "锤石"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "魔法猫咪": {
+    "roles": [
+      "SUP"
+    ],
+    "ultimate_name": "Final Chapter",
+    "ultimate_cd": [
+      85,
+      75,
+      65
+    ],
+    "icon": "icons/heroes/Yuumi.png",
+    "source_name": "Yuumi",
+    "aliases": [
+      "Yuumi",
+      "ユーミ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "麦林炮手": {
+    "roles": [
+      "ADC"
+    ],
+    "ultimate_name": "Buster Shot",
+    "ultimate_cd": [
+      70,
+      65,
+      60
+    ],
+    "icon": "icons/heroes/Tristana.png",
+    "source_name": "Tristana",
+    "aliases": [
+      "Tristana",
+      "トリスターナ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "黑暗之女": {
+    "roles": [
+      "MID"
+    ],
+    "ultimate_name": "Summon: Tibbers",
+    "ultimate_cd": [
+      70,
+      65,
+      60
+    ],
+    "icon": "icons/heroes/Annie.png",
+    "source_name": "Annie",
+    "aliases": [
+      "Annie",
+      "アニー"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "齐天大圣": {
+    "roles": [
+      "TOP",
+      "JG"
+    ],
+    "ultimate_name": "Cyclone",
+    "ultimate_cd": [
+      80,
+      70,
+      60
+    ],
+    "icon": "icons/heroes/MonkeyKing.png",
+    "source_name": "Wukong",
+    "aliases": [
+      "Wukong",
+      "ウーコン"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  },
+  "龙血武姬": {
+    "roles": [
+      "JG"
+    ],
+    "ultimate_name": "Dragon's Descent",
+    "ultimate_cd": [
+      1,
+      1,
+      1
+    ],
+    "icon": "icons/heroes/Shyvana.png",
+    "source_name": "Shyvana",
+    "aliases": [
+      "Shyvana",
+      "シヴァーナ"
+    ],
+    "ultimate_cd_source": "wildriftfire"
+  }
+}

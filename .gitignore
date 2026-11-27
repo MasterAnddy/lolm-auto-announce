@@ -1,0 +1,55 @@
+# Python environments and caches
+.venv/
+.ocr_env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build and packaging output
+build/
+dist/
+*.spec
+*.zip
+
+# Local runtime state
+app_config.json
+local_ai_config.json
+learned_data.json
+last_roster.json
+data/discord_channels.json
+data/discord_voice_config.json
+
+# Runtime logs and private captures
+实时OCR记录.txt
+召唤师技能记录.csv
+debug_recognition/
+work/
+data/stage_training/
+
+# Generated model candidates; keep models/stage_classifier/current tracked
+models/stage_classifier/candidates/
+models/stage_classifier/previous/
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Additional logs, databases, secrets, and virtual environments
+logs/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+!.env.example
+venv/
+env/
+ENV/
+.venv*/
+

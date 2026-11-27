@@ -1,0 +1,18 @@
+{
+  "version": "20260824-210827",
+  "classes": [
+    "loading",
+    "not_loading"
+  ],
+  "backbone": "mobilenetv2-12.onnx",
+  "backbone_sha256": "c0c3f76d93fa3fd6580652a45618618a220fced18babf65774ed169de0432ad5",
+  "feature_size": 1000,
+  "ridge": 10.0,
+  "temperature": 0.15,
+  "loading_auto_threshold": 0.82,
+  "loading_margin_threshold": 0.18,
+  "labels_file": "models\\stage_classifier\\labels.json",
+  "source_sample_count": 30,
+  "augmented_train_count": 126,
+  "passed_safety_gate": true
+}

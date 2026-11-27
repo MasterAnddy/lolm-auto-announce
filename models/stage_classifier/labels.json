@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "description": "人工复核的加载页二分类初始样本；不能从 final_result.screen_type 自动覆盖。",
+  "samples": [
+    {"path": "debug_recognition/20260713-020430-256012/input.png", "label": "loading", "split": "train", "source": "human_reviewed"},
+    {"path": "debug_recognition/20260713-133825-824346/input.png", "label": "loading", "split": "train", "source": "human_reviewed"},
+    {"path": "debug_recognition/20260803-184629-523289/input.png", "label": "loading", "split": "train", "source": "human_reviewed"},
+    {"path": "debug_recognition/20260803-190932-104394/input.png", "label": "loading", "split": "train", "source": "human_reviewed"},
+    {"path": "debug_recognition/20260803-222238-889701/input.png", "label": "loading", "split": "train", "source": "human_reviewed"},
+
+    {"path": "debug_recognition/20260803-164127-071537/input.png", "label": "not_loading", "split": "train", "stage": "draft", "source": "human_reviewed"},
+    {"path": "debug_recognition/20260803-171144-674455/input.png", "label": "not_loading", "split": "train", "stage": "draft", "source": "human_reviewed"},
+    {"path": "debug_recognition/20260805-001205-607342/input.png", "label": "not_loading", "split": "train", "stage": "draft", "source": "human_reviewed"},
+    {"path": "debug_recognition/20260805-003600-819187/input.png", "label": "not_loading", "split": "train", "stage": "draft", "source": "human_reviewed"},
+    {"path": "debug_recognition/20260805-003940-787369/input.png", "label": "not_loading", "split": "train", "stage": "draft", "source": "human_reviewed"},
+    {"path": "debug_recognition/20260806-100930-036712/input.png", "label": "not_loading", "split": "train", "stage": "draft", "source": "human_reviewed"},
+    {"path": "debug_recognition/20260806-101011-627919/input.png", "label": "not_loading", "split": "train", "stage": "draft", "source": "human_reviewed"},
+    {"path": "debug_recognition/20260814-000409-029298/input.png", "label": "not_loading", "split": "train", "stage": "draft", "source": "human_reviewed"},
+    {"path": "debug_recognition/20260713-020507-510400/input.png", "label": "not_loading", "split": "train", "stage": "scoreboard", "source": "reviewed_existing_route"},
+    {"path": "debug_recognition/20260713-020519-093455/input.png", "label": "not_loading", "split": "train", "stage": "scoreboard", "source": "reviewed_existing_route"},
+    {"path": "debug_recognition/20260713-095515-230340/input.png", "label": "not_loading", "split": "train", "stage": "scoreboard", "source": "reviewed_existing_route"},
+    {"path": "debug_recognition/20260803-170510-633364/input.png", "label": "not_loading", "split": "train", "stage": "scoreboard", "source": "human_reviewed"},
+    {"path": "debug_recognition/20260803-170734-178761/input.png", "label": "not_loading", "split": "train", "stage": "scoreboard", "source": "human_reviewed"},
+    {"path": "debug_recognition/20260803-231557-969826/input.png", "label": "not_loading", "split": "train", "stage": "scoreboard", "source": "reviewed_existing_route"},
+    {"path": "debug_recognition/20260804-182020-329167/input.png", "label": "not_loading", "split": "train", "stage": "scoreboard", "source": "reviewed_existing_route"},
+    {"path": "debug_recognition/20260814-002010-141894/input.png", "label": "not_loading", "split": "train", "stage": "scoreboard", "source": "reviewed_existing_route"},
+
+    {"path": "debug_recognition/20260713-181217-836176/input.png", "label": "loading", "split": "validation", "source": "human_reviewed"},
+    {"path": "debug_recognition/20260810-235632-340751/input.png", "label": "not_loading", "split": "validation", "stage": "draft", "source": "human_reviewed"},
+    {"path": "debug_recognition/20260813-224854-132327/input.png", "label": "not_loading", "split": "validation", "stage": "scoreboard", "source": "reviewed_existing_route"},
+    {"path": "work/audit_live_pure_game_fixed.png", "label": "not_loading", "split": "validation", "stage": "game", "source": "human_reviewed"},
+
+    {"path": "debug_recognition/20260813-224733-518678/input.png", "label": "loading", "split": "test", "source": "human_reviewed"},
+    {"path": "debug_recognition/20260824-202702-696958/input.png", "label": "not_loading", "split": "test", "stage": "draft", "source": "current_false_positive"},
+    {"path": "debug_recognition/20260824-202410-711435/input.png", "label": "not_loading", "split": "test", "stage": "result", "source": "current_false_positive"},
+    {"path": "debug_recognition/20260815-011820-448937/input.png", "label": "not_loading", "split": "test", "stage": "scoreboard", "source": "reviewed_existing_route"},
+    {"path": "work/audit_current_normalized_game.png", "label": "not_loading", "split": "test", "stage": "game", "source": "human_reviewed"}
+  ]
+}

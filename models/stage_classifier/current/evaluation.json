@@ -1,0 +1,97 @@
+{
+  "passed": true,
+  "classes": [
+    "loading",
+    "not_loading"
+  ],
+  "validation": {
+    "count": 4,
+    "accuracy": 1.0,
+    "loading_recall": 1.0,
+    "not_loading_recall": 1.0,
+    "false_loading": 0,
+    "missed_loading": 0,
+    "confusion": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        3
+      ]
+    ]
+  },
+  "test": {
+    "count": 5,
+    "accuracy": 1.0,
+    "loading_recall": 1.0,
+    "not_loading_recall": 1.0,
+    "false_loading": 0,
+    "missed_loading": 0,
+    "confusion": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        4
+      ]
+    ]
+  },
+  "loading_auto_threshold": 0.82,
+  "loading_margin_threshold": 0.18,
+  "test_predictions": [
+    {
+      "path": "debug_recognition\\20260813-224733-518678\\input.png",
+      "expected": "loading",
+      "predicted": "loading",
+      "loading_probability": 0.9972473978996277,
+      "probabilities": {
+        "loading": 0.9972473978996277,
+        "not_loading": 0.0027525939512997866
+      }
+    },
+    {
+      "path": "debug_recognition\\20260824-202702-696958\\input.png",
+      "expected": "not_loading",
+      "predicted": "not_loading",
+      "loading_probability": 0.001782825798727572,
+      "probabilities": {
+        "loading": 0.001782825798727572,
+        "not_loading": 0.9982171654701233
+      }
+    },
+    {
+      "path": "debug_recognition\\20260824-202410-711435\\input.png",
+      "expected": "not_loading",
+      "predicted": "not_loading",
+      "loading_probability": 0.0009602783247828484,
+      "probabilities": {
+        "loading": 0.0009602783247828484,
+        "not_loading": 0.9990397095680237
+      }
+    },
+    {
+      "path": "debug_recognition\\20260815-011820-448937\\input.png",
+      "expected": "not_loading",
+      "predicted": "not_loading",
+      "loading_probability": 0.019068345427513123,
+      "probabilities": {
+        "loading": 0.019068345427513123,
+        "not_loading": 0.9809316992759705
+      }
+    },
+    {
+      "path": "work\\audit_current_normalized_game.png",
+      "expected": "not_loading",
+      "predicted": "not_loading",
+      "loading_probability": 0.1601327806711197,
+      "probabilities": {
+        "loading": 0.1601327806711197,
+        "not_loading": 0.8398672342300415
+      }
+    }
+  ]
+}
